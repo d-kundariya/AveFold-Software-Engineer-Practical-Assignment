@@ -2,9 +2,9 @@
 AveFold | Software Engineer Practical Assignment
 
 
-# Dhruvi Kundariya — Developer Identity
+# Dhruvi  — Developer Identity
 
-A responsive, single-file profile page for **Dhruvi Kundariya**, Software Engineer II. Built with semantic HTML, CSS, and vanilla JavaScript; no build step or package installation is required.
+A responsive, single-file profile page for **Dhruvi**, Software Engineer II. Built with semantic HTML, CSS, and vanilla JavaScript; no build step or package installation is required.
 
 ## Features
 
@@ -25,7 +25,3 @@ Open `index.html` in a modern browser. The page does not require a server or bui
 4. Choose the `main` branch and `/ (root)`, then select **Save**.
 5. When deployment completes, GitHub Pages will show the live site URL in the Pages settings.
 
-## Contact
-
-- Email: [dhruvikundariya@gmail.com](mailto:dhruvikundariya@gmail.com)
-- LinkedIn: [Dhruvi Kundariya](https://linkedin.com/in/dhruvi-kundariya-8a02a4134)
