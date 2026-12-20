@@ -85,6 +85,28 @@ html[data-theme=light] .toggle-thumb{transform:translateX(38px);background:#fff3
 :root{--node-filter:brightness(1.55) saturate(1.15);--rust-accent:#f28a68}
 html[data-theme=light]{--node-filter:brightness(.78) saturate(1.15);--rust-accent:#b3422b}
 .node-symbol img{filter:var(--node-filter)}
+@media(max-width:600px){
+  .shell{padding:16px 14px 18px}
+  .topbar{height:auto;min-height:48px;margin-bottom:18px;grid-template-columns:minmax(0,1fr) auto}
+  .brand{min-width:0}.brand-meta{font-size:8px;line-height:1.45}
+  .top-actions{justify-content:flex-end}
+  .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:23px 19px 21px;min-height:0;text-align:center;border-radius:18px}
+  .avatar-wrap{grid-column:1;grid-row:1;order:0;justify-self:center;width:128px;height:128px;margin:0 auto 18px}
+  .avatar{width:114px;height:114px;font-size:38px}
+  .verified{right:0;bottom:7px;width:32px;height:32px}
+  .years{left:auto;right:-23px;bottom:2px;padding:7px 9px;white-space:nowrap}
+  .hero-copy{grid-column:1;grid-row:2;order:0;width:100%;max-width:none}
+  .eyebrow{justify-content:center}
+  .name{font-size:clamp(36px,10vw,48px);line-height:1.02;margin:12px 0 10px;overflow-wrap:anywhere}
+  .role{font-size:15px;line-height:1.45}
+  .specialty{max-width:100%;font-size:8px;line-height:1.7;letter-spacing:.035em}
+  .intro{font-size:13px;line-height:1.7;margin:15px auto;max-width:38ch}
+  .hero-meta{justify-content:center;gap:8px;font-size:10px}
+  .hero-copy>div:last-child{margin-top:18px!important}
+  .connect{min-height:46px;justify-content:center}
+  .section-head{margin-top:24px}
+}
+@media(max-width:360px){.shell{padding-left:11px;padding-right:11px}.hero{padding-left:15px;padding-right:15px}.name{font-size:35px}.specialty{font-size:7.5px}.years{right:-17px}}
 
 </style></head>
 <body><div class="shell"><header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true">DK</div><div class="brand-meta mono">DIGITAL PROFILE<br>2026 / ENGINEERING</div></div><div class="top-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false"><span class="toggle-thumb"><svg id="thumbIcon" viewBox="0 0 24 24" aria-hidden="true"></svg></span></button></div></header>
